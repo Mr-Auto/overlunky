@@ -22,9 +22,6 @@ jobs:
       contents: write
 
     steps:
-      - name: Install llvm 17
-        run: choco install llvm --version 17.0.6 --allow-downgrade -y
-
       - uses: actions/checkout@v7
         with:
           fetch-depth: 1
