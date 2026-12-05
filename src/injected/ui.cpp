@@ -5289,7 +5289,7 @@ void render_clickhandler()
         ImGui::InvisibleButton("canvas", ImGui::GetContentRegionMax(), ImGuiButtonFlags_MouseButtonLeft | ImGuiButtonFlags_MouseButtonRight);
         if (ImGui::BeginDragDropTarget())
         {
-            if (const auto payload = ImGui::AcceptDragDropPayload("TAB", ImGuiDragDropFlags_AcceptNoDrawDefaultRect))
+            if (ImGui::AcceptDragDropPayload("TAB", ImGuiDragDropFlags_AcceptNoDrawDefaultRect))
             {
                 detach(active_tab);
                 detach_tab = active_tab;
